@@ -1,0 +1,12 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+Pillow==10.3.0
+numpy==1.26.4
+
+# Choose ONE based on your deployment:
+# Option A - Full TensorFlow (for .keras and .h5 models)
+tensorflow==2.16.1
+
+# Option B - Lightweight TFLite only (for .tflite models, much smaller)
+# tflite-runtime==2.14.0

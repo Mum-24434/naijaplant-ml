@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Trained model files (these are often huge — see note below on hosting separately)
+# Comment these two lines out if your .tflite/.h5 file is SMALL ENOUGH to commit (under ~50MB)
+#*.h5
+#*.tflite
+#models/active/*.tflite
+#models/active/*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Editor/OS files
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
